@@ -1,0 +1,12 @@
+[project]
+name = "churn-prediction"
+version = "0.1.0"
+description = "Customer Churn Risk Analyzer"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["src*", "app*"]

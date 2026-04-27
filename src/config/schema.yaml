@@ -1,0 +1,65 @@
+columns:
+  customerID:
+    dtype: categorical
+
+  gender:
+    dtype: categorical
+    allowed_values: ["Male", "Female"]
+
+  SeniorCitizen:
+    dtype: numerical
+
+  Partner:
+    dtype: categorical
+
+  Dependents:
+    dtype: categorical
+
+  tenure:
+    dtype: numerical
+
+  PhoneService:
+    dtype: categorical
+
+  MultipleLines:
+    dtype: categorical
+
+  InternetService:
+    dtype: categorical
+
+  OnlineSecurity:
+    dtype: categorical
+
+  OnlineBackup:
+    dtype: categorical
+
+  DeviceProtection:
+    dtype: categorical
+
+  TechSupport:
+    dtype: categorical
+
+  StreamingTV:
+    dtype: categorical
+
+  StreamingMovies:
+    dtype: categorical
+
+  Contract:
+    dtype: categorical
+
+  PaperlessBilling:
+    dtype: categorical
+
+  PaymentMethod:
+    dtype: categorical
+
+  MonthlyCharges:
+    dtype: numerical
+
+  TotalCharges:
+    dtype: numerical
+
+  Churn:
+    dtype: categorical
+    allowed_values: ["Yes", "No"]

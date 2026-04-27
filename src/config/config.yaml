@@ -1,0 +1,9 @@
+data_ingestion:
+  data_path: data/raw/Telco-Customer-Churn.csv
+
+data_transformation:
+  preprocessor_obj_file_path: artifacts/preprocessor/preprocessor.pkl
+
+model_trainer:
+  test_size: 0.2
+  random_state: 42
